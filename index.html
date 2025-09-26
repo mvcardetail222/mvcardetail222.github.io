@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MV Car — Productos & Servicios</title>
+  <meta name="description" content="MV Car — tienda y servicios de detailing automotriz" />
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .nav-backdrop { backdrop-filter: blur(6px); }
+    .product-img { aspect-ratio:16/10; object-fit:cover }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Topbar -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center py-4">
+        <a href="#" class="flex items-center gap-3">
+          <img src="logomv.png" alt="MV Car Logo" class="h-12 w-auto">
+          <span class="font-semibold text-xl text-red-600">MV Car</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#productos" class="hover:text-red-600">Productos</a>
+          <a href="#servicios" class="hover:text-red-600">Servicios</a>
+          <a href="#contacto" class="hover:text-red-600">Contacto</a>
+        </nav>
+        <div class="flex items-center gap-4">
+          <button id="menuBtn" class="md:hidden p-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t nav-backdrop">
+      <div class="px-4 py-3 space-y-2">
+        <a href="#productos" class="block">Productos</a>
+        <a href="#servicios" class="block">Servicios</a>
+        <a href="#contacto" class="block">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="bg-gradient-to-r from-gray-800 to-red-700 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-28 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">MV Car — Estética Vehicular Premium</h1>
+          <p class="mt-4 text-lg max-w-xl">Productos seleccionados y servicios profesionales para que tu auto luzca como nuevo.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#productos" class="px-5 py-3 bg-white text-red-600 rounded-lg font-semibold shadow">Ver productos</a>
+            <a href="https://wa.me/2645029535" target="_blank" class="px-5 py-3 border border-white text-white rounded-lg">Pedir presupuesto</a>
+          </div>
+          <div class="mt-6 text-sm opacity-90">Seguinos: <a href="#" class="underline">Instagram</a> • <a href="https://wa.me/5491100000000" class="underline">WhatsApp</a></div>
+        </div>
+        <div class="hidden lg:block">
+          <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+            <img src="Fotos/Presentaciones/fotoprincipal.jpeg" alt="hero car" class="product-img w-full">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="text-2xl font-semibold mb-6">Productos destacados</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img class="product-img w-full" src="Fotos/Productos/producto1.png" alt="Producto 1">
+          <div class="p-4">
+            <h3 class="font-medium">Pulidor Premium 250ml</h3>
+            <p class="mt-2 text-sm text-gray-600">Ideal para acabados y brillo intenso.</p>
+            <div class="mt-4 text-lg font-semibold text-red-600">$13.990</div>
+          </div>
+        </article>
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img class="product-img w-full" src="Fotos/Productos/producto2.png" alt="Producto 2">
+          <div class="p-4">
+            <h3 class="font-medium">Shampoo concentrado 1L</h3>
+            <p class="mt-2 text-sm text-gray-600">Espuma activa y secado más rápido.</p>
+            <div class="mt-4 text-lg font-semibold text-red-600">$8.500</div>
+          </div>
+        </article>
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img class="product-img w-full" src="Fotos/Productos/producto3. png.webp" alt="Producto 3">
+          <div class="p-4">
+            <h3 class="font-medium">Sellador Cerámico 30ml</h3>
+            <p class="mt-2 text-sm text-gray-600">Protección de larga duración.</p>
+            <div class="mt-4 text-lg font-semibold text-red-600">$19.990</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Servicios destacados -->
+    <section id="servicios" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="text-2xl font-semibold mb-6">Servicios destacados</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img class="product-img w-full" src="Fotos/Servicios/lavadopremiun.jpeg" alt="Servicio 1">
+          <div class="p-4">
+            <h3 class="font-medium">Lavado Premium</h3>
+            <p class="mt-2 text-sm text-gray-600">Lavado completo con productos de primera calidad.</p>
+          </div>
+        </article>
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img class="product-img w-full" src="Fotos/Servicios/Interior.jpeg" alt="Servicio 2">
+          <div class="p-4">
+            <h3 class="font-medium">Detailing Interior</h3>
+            <p class="mt-2 text-sm text-gray-600">Limpieza profunda de tapizados, alfombras y plásticos.</p>
+          </div>
+        </article>
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img class="product-img w-full" src="Fotos/Servicios/Ceramico.jpeg" alt="Servicio 3">
+          <div class="p-4">
+            <h3 class="font-medium">Tratamiento Cerámico</h3>
+            <p class="mt-2 text-sm text-gray-600">Protección avanzada contra rayones y suciedad.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bloque Servicios profesionales -->
+    <section class="bg-gray-100 py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <h3 class="text-2xl font-semibold">Servicios profesionales</h3>
+          <p class="mt-3 text-gray-600">Pulidos, encapsulados cerámicos, limpieza interior, descontaminación y más.</p>
+          <a href="https://wa.me/5491100000000" target="_blank" class="mt-4 inline-block px-4 py-2 bg-red-600 text-white rounded-lg">Pedir presupuesto</a>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-lg bg-white">
+          <img src="Fotos/Presentaciones/Ultimafoto.jpeg" alt="servicios" class="product-img w-full">
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-gray-900 text-gray-100 py-10 mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <img src="logomv.png" alt="MV Car Logo" class="h-10 w-auto">
+            <div>
+              <div class="font-semibold">MV Car</div>
+              <div class="text-sm opacity-80">Productos & Servicios</div>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300">Tienda online y servicios profesionales de detailing. Envíos a todo el país.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-2">Enlaces</h4>
+          <ul class="space-y-1 text-sm text-gray-300">
+            <li><a href="#productos" class="underline">Productos</a></li>
+            <li><a href="#servicios" class="underline">Servicios</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-2">Contacto</h4>
+          <p class="text-sm text-gray-300">WhatsApp: <a class="underline" href="https://wa.me/2645029535">+54 9 11 0000-0000</a></p>
+          <p class="text-sm text-gray-300 mt-2">Instagram: <a class="underline" href="#">mv.cardetail</a></p>
+          <p class="text-sm text-gray-400 mt-4">© MV Car — Todos los derechos reservados</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
